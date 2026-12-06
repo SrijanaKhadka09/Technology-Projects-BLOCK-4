@@ -19,23 +19,55 @@ First, choose:
 ---
 
 ## 1) Executive summary (≈150 words)
-*Give one‑sentence findings for (a) the data‑centre operator or (b) the digital platform. State the single most impactful improvement you recommend to each, with one reason why it would help.*
 
 
-Data 
+Data centres and digital platforms consume large amounts of electricity and water, creating environmental challenges. This report examines Google's data centres and YouTube's digital services to understand their environmental impacts.
+
+Google has made progress in renewable energy and water replenishment, but its increasing electricity demand remains a major concern. In 2025, Google's data centres consumed approximately 42.4 million MWh of electricity.
+
+YouTube also depends on large-scale computing and network infrastructure to deliver video content to millions of users. However, YouTube does not publish a separate environmental footprint, making its individual impact difficult to measure.
+
+The most important improvement for Google would be to increase the use of carbon-free electricity at every hour of the day. For YouTube, improving video delivery efficiency and using lower-carbon computing regions could reduce environmental impacts without affecting viewing quality.
+
+ 
 
 ---
 
 ## 2) Case A — Data‑centre operator: <Operator name>
 
 ### 2.1 What they report (energy, carbon by scope, water)
-*Bullet the most recent **quantitative** facts the operator discloses. Include any notes on Scope 1/2/3, renewable/clean‑power strategy, and **water** (e.g., WUE or water‑reduction initiatives). Each item should end with an inline citation link.*
 
-- Example: "Scope 2 (location‑based) trend in region X …" (source)
-- Example: "Water reporting / WUE (if published) …" (source)
+   Google publishes annual environmental reports containing information about electricity consumption, greenhouse gas emissions and water usage.
+
+   The following figures are from Google's 2026 Environmental Report, covering the 2025 reporting year.
+
+Energy consumption:
+
+ -Google's data centres consumed approximately 42,415,800 MWh of electricity in 2025.
+ -Total electricity consumption across Google was approximately 43,586,600 MWh.
+ -Google matched 100% of its annual electricity consumption with renewable energy             purchases in 2025. However, this does not mean that every hour of electricity was          carbon-free.
+ -Google contracted more than 12 GW of additional clean energy in 2025.
+
+Carbon emissions:
+
+Google reports emission under three scopes:
+
+ - Scope 1: 86,100 tones of  CO₂ equivalent (tCO₂e) in 2025, mainly from fuel, heating and     refrigerant leakage.
+ - Scope 2(location-based): 15,148,700 tCO₂e.
+ - Scope 2(market-based): 2,815,000 tCO₂e, mainly associated with its supply chain and         other indirect activities.
+
+  Water consumption:
+
+  -Google's data centres withdrew approximately 13,562 million gallons of water in 2025.
+  -They consumed approximately 10,523 million gallons of water.
+  -Google replenished approximately 7,717 million gallons of freshwater, equal to 78% of       its reported freshwater consumption for replenishment purposes.
+  -Google also uses water-efficiency measures to reduce the amount of water needed for         cooling.
+
+   These figures show the Google is investing in renewable energy and water conservative,      but its growing infrastructure continues to create environmental pressure.
+   
 
 ### 2.2 LB vs MB in practice (2–4 sentences)
-*Explain the difference between **location‑based (LB)** and **market‑based (MB)** emissions for electricity, and why LB is the right view for **engineering choices** (region/time). If available, add one sentence referencing your operator’s cloud carbon tooling (e.g., AWS CCFT, Google Carbon Footprint, Azure Carbon Optimisation) and what it shows.*
+
 
 ### 2.3 Risks & trade‑offs (grid & water) (≈1 paragraph)
 *Discuss siting/latency vs. carbon trade‑offs and **water** considerations (evaporative vs air/refrigerant cooling; potential **peak‑day water spikes**). Cite at least **two** sources here.*
