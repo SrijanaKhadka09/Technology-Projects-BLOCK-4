@@ -5,7 +5,14 @@
 
 First, choose:
 - **One data‑centre operator** (e.g., AWS, Azure/Microsoft, Google, Equinix, Digital Realty, OVH) and
+
+- Data-centre operator: Google
+   
 - **One digital platform** (e.g., YouTube, Instagram, Netflix, TikTok, X, or a generative‑AI service).
+
+- Digital platform: YouTube
+
+
 
 > Keep claims grounded in the companies’ published reports or reputable analyses. **Link and cite every number.**
 
@@ -13,6 +20,9 @@ First, choose:
 
 ## 1) Executive summary (≈150 words)
 *Give one‑sentence findings for (a) the data‑centre operator or (b) the digital platform. State the single most impactful improvement you recommend to each, with one reason why it would help.*
+
+
+Data 
 
 ---
 
