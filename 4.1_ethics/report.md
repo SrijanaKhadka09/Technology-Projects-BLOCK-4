@@ -3,9 +3,9 @@
 > Fill in every section. Be precise, cite where relevant, and keep it concise.
 
 ## 0) Group & Roles
-- Group members: `Srijana Khadka`, `Dipesh Prasad Kushwaha`, `Suraj Prasad Yadav`
+- Group members: `Srijana Khadka`,'Jazba Ahmad', `Dipesh Prasad Kushwaha`, `Suraj Prasad Yadav`
 - Roles (first half → second half):  
-  - Research Lead: `Name` → `Srijana Khadka`  
+  - Research Lead: `Name` → `Srijana Khadka`, 'Jazba Ahmad' 
   - Discussion Lead: `Name` → `Suraj Prasad Yadav`  
   - Scribe & Synthesiser: `Name` → `Dipesh Prasad Kushwaha`
 
