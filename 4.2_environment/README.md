@@ -81,7 +81,7 @@ Google reports emission under three scopes:
 
 ### 2.3 Risks & trade‑offs (grid & water) (≈1 paragraph)
    Google faces several environmental challenges when choosing locations for data centres.    Some locations offer faster network connections and lower latency, but their               electricity may come from carbon-intensive sources. Other locations may have cleaner       electricity but may be further away from users. Therefore, companies must balance          network performance, electricity availability and environmental impact. Water is           another important concern because some data centres use evaporative cooling systems,       which consume water during the cooling process. Air-based or alternative cooling           systems can reduce water consumption, although they may increase electricity               requirements depending on the climate and design. Water demand may also increase during    hot weather when cooling systems work harder. The International Energy Agency              highlights that data-centre growth can create local electricity-grid pressure, making      better energy planning and flexible operations important.
----
+
 
 ## 3) Case B — Digital platform: <Platform name>
 
