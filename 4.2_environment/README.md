@@ -141,6 +141,7 @@ Google Cloud. Carbon Footprint Reporting Methodology. Google Cloud Documentation
 
 International Energy Agency (2025). Energy and AI — Executive Summary. IEA Report
 
+
 Conclusion
 
 This report demonstrates that data centres and digital platforms have significant environmental responsibilities. Google has made progress through renewable energy investments, improved computing efficiency and water replenishment. However, increasing electricity demand and water consumption remain important challenges. YouTube can also contribute by improving video delivery efficiency and adopting carbon-aware computing practices. Both companies should continue improving transparency and investing in practical solutions to reduce their environmental impact.
